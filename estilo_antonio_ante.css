@@ -1,0 +1,392 @@
+:root {
+    --negro: #111111;               /* Negro editorial */
+    --arena: #f4f3ef;               /* Fondo lino/arena claro */
+    --coral: #e11d48;               /* Acento moderno diseño */
+    --blanco: #ffffff;
+    --texto: #404040;
+    --linea: #e5e5e5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.65;
+}
+
+h1, h2, h3 {
+    font-family: 'Syne', sans-serif;
+    color: var(--negro);
+}
+
+/* Navegación Editorial Minimalista */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.2rem 8%;
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--linea);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--negro);
+    font-weight: 600;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--coral);
+}
+
+/* Hero Estilo Portada de Revista (Claro y Minimalista) */
+.hero {
+    padding: 7.5rem 8% 5rem;
+    background-color: var(--arena);
+    border-bottom: 1px solid var(--linea);
+}
+
+.hero-container {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.hero-top-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #737373;
+    padding-bottom: 1rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid #d4d4d4;
+}
+
+.hero-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 3.6rem;
+    line-height: 1.08;
+    margin-bottom: 1.5rem;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    color: var(--texto);
+    text-align: justify;
+}
+
+.hero-video {
+    position: relative;
+}
+
+.video-tag {
+    display: inline-block;
+    background-color: var(--negro);
+    color: var(--blanco);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    margin-bottom: 0.8rem;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.14);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Contenedor General y Encabezados */
+.container {
+    padding: 6rem 8%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: left;
+    margin-bottom: 4rem;
+    max-width: 680px;
+}
+
+.pill-tag {
+    display: inline-block;
+    border: 1px solid var(--negro);
+    color: var(--negro);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 0.3rem 0.9rem;
+    border-radius: 50px;
+    margin-bottom: 0.8rem;
+}
+
+.pill-tag.light {
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--blanco);
+}
+
+.section-header h2 {
+    font-size: 2.9rem;
+    margin-bottom: 0.6rem;
+    line-height: 1.1;
+}
+
+/* Atractivos: Galería Escalonada (Staggered Grid) */
+.runway-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.runway-card {
+    background-color: var(--blanco);
+    transition: transform 0.3s ease;
+}
+
+/* Desplaza hacia abajo las tarjetas pares para efecto pasarela */
+.runway-offset {
+    margin-top: 3.5rem;
+}
+
+.runway-card:hover {
+    transform: translateY(-6px);
+}
+
+.runway-img-box {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 1.2rem;
+    height: 290px;
+}
+
+.runway-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.runway-card:hover .runway-img-box img {
+    transform: scale(1.05);
+}
+
+.runway-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: rgba(255, 255, 255, 0.92);
+    color: var(--negro);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0.85rem;
+    border-radius: 50px;
+}
+
+.runway-body h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.runway-body p {
+    font-size: 0.94rem;
+    text-align: justify;
+    color: #525252;
+}
+
+/* Gastronomía: Tarjetas Retrato Numeradas */
+.gastronomia {
+    background-color: var(--arena);
+    border-top: 1px solid var(--linea);
+    border-bottom: 1px solid var(--linea);
+}
+
+.portrait-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.portrait-card {
+    position: relative;
+    background-color: var(--blanco);
+    padding: 1.4rem;
+    border-radius: 20px;
+    border: 1px solid var(--linea);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.portrait-card:hover {
+    border-color: var(--coral);
+    transform: translateY(-6px);
+}
+
+.bg-num {
+    display: block;
+    font-family: 'Syne', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #e5e5e5;
+    line-height: 1;
+    margin-bottom: 0.8rem;
+}
+
+.portrait-card:hover .bg-num {
+    color: var(--coral);
+}
+
+.portrait-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1.1rem;
+}
+
+.portrait-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.portrait-card p {
+    font-size: 0.9rem;
+    text-align: justify;
+    color: #525252;
+}
+
+/* Llamado a la acción final */
+.cta {
+    padding: 5.5rem 8%;
+    background-color: var(--blanco);
+}
+
+.cta-inner {
+    max-width: 1150px;
+    margin: 0 auto;
+    background-color: var(--negro);
+    color: var(--blanco);
+    padding: 4.5rem 3rem;
+    border-radius: 28px;
+    text-align: center;
+}
+
+.cta-inner h2 {
+    color: var(--blanco);
+    font-size: 2.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.cta-inner p {
+    color: #a3a3a3;
+    font-size: 1.05rem;
+    margin-bottom: 2.2rem;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background-color: var(--coral);
+    color: var(--blanco);
+    font-weight: 600;
+    padding: 1rem 2.3rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #be123c;
+    transform: translateY(-3px);
+}
+
+footer {
+    background-color: var(--arena);
+    color: #737373;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.88rem;
+    border-top: 1px solid var(--linea);
+}
+
+/* Adaptación Responsiva */
+@media (max-width: 1024px) {
+    .runway-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .portrait-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 1rem;
+        font-size: 0.78rem;
+    }
+    .hero-top-meta {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .hero-main-grid,
+    .runway-grid,
+    .portrait-grid {
+        grid-template-columns: 1fr;
+    }
+    .runway-offset {
+        margin-top: 0;
+    }
+}

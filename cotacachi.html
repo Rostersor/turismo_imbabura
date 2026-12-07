@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotacachi | ImbaTour</title>
+    <link rel="icon" type="image/x-icon" href="img/Icono_Pag.ico">
+    <link rel="stylesheet" href="estilo_cotacachi.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Página principal</a></li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#atractivos">Qué Visitar</a></li>
+                <li><a href="#gastronomia">Sabores</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Principal (Hero con estética artesanal) -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <!-- Columna Izquierda: Texto -->
+            <div class="hero-content">
+                <span class="badge">Cotacachi • Capital Musical y del Cuero</span>
+                <h1>Artesanía, música y paisajes volcánicos</h1>
+                <p>Enclavada a las faldas de la imponente Mama Cotacachi, esta ciudad encanta a cada visitante con el
+                    aroma de sus talleres de talabartería, las melodías que nacen en cada rincón y la belleza mística de
+                    la Reserva Ecológica Cotacachi-Cayapas. Recorre la famosa Calle 10 de Agosto llena de creaciones en
+                    cuero fino, navega alrededor de los islotes de la Laguna de Cuicocha y disfruta de un clima
+                    primaveral en un pueblo declarado Pueblo Mágico del Ecuador.</p>
+            </div>
+
+            <!-- Columna Derecha: Video de YouTube -->
+            <div class="hero-video">
+                <div class="leather-frame">
+                    <div class="video-wrapper">
+                        <!-- Reemplaza VIDEO_ID_COTACACHI con el enlace embed de tu video -->
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/7HG2tScCf14?si=7byS7ekkmuHh7mvr"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Atractivos Principales -->
+    <section id="atractivos" class="container">
+        <div class="section-header">
+            <span class="tag">Naturaleza y Tradición</span>
+            <h2>Lugares Imperdibles</h2>
+            <p>Desde cráteres volcánicos llenos de vida hasta calles repletas de arte en cuero y música.</p>
+        </div>
+
+        <div class="catalog-grid">
+            <!-- LUGAR 1 -->
+            <article class="catalog-card">
+                <div class="catalog-img-box">
+                    <img src="img/Laguna de Cuicocha.jpg" alt="Laguna de Cuicocha">
+                </div>
+                <div class="catalog-body">
+                    <span class="catalog-tag">Reserva Ecológica</span>
+                    <h3>Laguna de Cuicocha</h3>
+                    <p>Un impresionante cráter volcánico activo lleno de aguas cristalinas azul turquesa con dos islotes
+                        centrales (Yerovi y Teodoro Wolf). Ideal para paseos en lancha y senderismo panorámico.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 2 -->
+            <article class="catalog-card">
+                <div class="catalog-img-box">
+                    <img src="img/Cotacachi.jpg" alt="Calle 10 de Agosto Cotacachi">
+                </div>
+                <div class="catalog-body">
+                    <span class="catalog-tag">Talabartería Fina</span>
+                    <h3>Calle 10 de Agosto (Zona del Cuero)</h3>
+                    <p>El corazón comercial y artesanal de la ciudad, donde decenas de tiendas y talleres exhiben
+                        chaquetas, bolsos, calzado y accesorios trabajados a mano con cuero de exportación.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 3 -->
+            <article class="catalog-card">
+                <div class="catalog-img-box">
+                    <img src="img/valles.jpg" alt="Valle de Intag">
+                </div>
+                <div class="catalog-body">
+                    <span class="catalog-tag">Bosque Nublado</span>
+                    <h3>Valle de Íntag</h3>
+                    <p>Un paraíso subtropical famoso por su biodiversidad, cascadas escondidas, aguas termales de
+                        Nangulví, avistamiento de aves y café orgánico de altura cultivado en comunidad.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 4 -->
+            <article class="catalog-card">
+                <div class="catalog-img-box">
+                    <img src="img/Cantón Cotacachi - Wikipedia, la enciclopedia libre.jpg" alt="Parque La Matriz e Iglesia">
+                </div>
+                <div class="catalog-body">
+                    <span class="catalog-tag">Centro Cultural</span>
+                    <h3>Parque La Matriz y Museo</h3>
+                    <p>Rodeado de arquitectura tradicional y la histórica Iglesia Matriz, este espacio reúne el Museo de
+                        las Culturas y eventos musicales al aire libre que honran su título de Capital Musical.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 5 -->
+            <article class="catalog-card catalog-wide">
+                <div class="catalog-img-box">
+                    <img src="img/Mt_ Cotacachi 12,000ft.jpg" alt="Volcán Mama Cotacachi">
+                </div>
+                <div class="catalog-body">
+                    <span class="catalog-tag">Alta Montaña</span>
+                    <h3>Volcán Mama Cotacachi</h3>
+                    <p>Con sus 4.944 metros de altitud, esta imponente montaña guardiana ofrece rutas de andinismo entre
+                        pajonales y arenales volcánicos, regalando vistas inolvidables de toda la provincia de Imbabura
+                        y sus lagunas.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Sección Gastronomía -->
+    <section id="gastronomia" class="gastronomia">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Sazón Cotacacheña</span>
+                <h2>Sabores que conquistan</h2>
+                <p>La cocina tradicional de Cotacachi es reconocida en todo el norte del país por sus adobos y bebidas
+                    típicas.</p>
+            </div>
+
+            <div class="gastro-leather-grid">
+                <!-- PLATO 1 -->
+                <article class="leather-card">
+                    <img src="img/Carne colorada {Carne con adobo de achiote}.jpg" alt="Carnes Coloradas de Cotacachi" class="leather-img">
+                    <div class="leather-content">
+                        <span class="leather-badge">Plato Emblemático</span>
+                        <h3>Carnes Coloradas</h3>
+                        <p>Carne de cerdo adobada con achiote, ajo, comino y chicha de jora, frita lentamente y servida
+                            con mote cocido, tortillas de papa, empanadas de queso, aguacate y ají de tomate de árbol.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- PLATO 2 -->
+                <article class="leather-card">
+                    <img src="img/Chicha de Jora - Recetas de Ecuador.jpg" alt="Chicha de Jora" class="leather-img">
+                    <div class="leather-content">
+                        <span class="leather-badge">Bebida Tradicional</span>
+                        <h3>Chicha de Jora</h3>
+                        <p>Bebida ancestral fermentada en pondos de barro a partir de maíz germinado, refrescante y
+                            acompañante inseparable de las Carnes Coloradas y las festividades del Inti Raymi.</p>
+                    </div>
+                </article>
+
+                <!-- PLATO 3 -->
+                <article class="leather-card">
+                    <img src="img/EMPANADA DE QUESO.jpg" alt="Empanadas de Queso y Morocho" class="leather-img">
+                    <div class="leather-content">
+                        <span class="leather-badge">Antojo Típico</span>
+                        <h3>Empanadas de Queso y Morocho</h3>
+                        <p>Crujientes empanadas recién salidas del sartén, espolvoreadas con azúcar o acompañadas de ají
+                            casero, ideales para disfrutar en los portales del centro histórico.</p>
+                    </div>
+                </article>
+
+                <!-- PLATO 4 -->
+                <article class="leather-card">
+                    <img src="img/Descubre las bondades del café de especialidad orgánico.jpg" alt="Café Orgánico de Íntag" class="leather-img">
+                    <div class="leather-content">
+                        <span class="leather-badge">Cosecha Local</span>
+                        <h3>Café Orgánico de Íntag</h3>
+                        <p>Cultivado bajo sombra en los bosques subtropicales del cantón, destaca por su aroma intenso y
+                            notas achocolatadas, perfecto para acompañar pan artesanal.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Llamado a la acción final -->
+    <section id="planifica" class="cta">
+        <div class="cta-box">
+            <h2>¿Listo para conocer Cotacachi?</h2>
+            <p>A solo 15 minutos de Otavalo y 35 minutos de Ibarra, te espera un destino lleno de arte y naturaleza.</p>
+            <a href="https://maps.app.goo.gl/XZjssKsuhBsehPMk7" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Ver Cotacachi en Google Maps</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ImbaTour - Guía Turística de Cotacachi, Imbabura. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>

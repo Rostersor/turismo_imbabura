@@ -1,0 +1,246 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6f0; /* Tono crema natural muy suave */
+    color: #1f2d1f;
+    line-height: 1.6;
+}
+
+/* Encabezado y Menú Horizontal */
+header {
+    background-color: #143625; /* Verde bosque profundo */
+    color: #f8f9fa;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.logo-titulo {
+    text-align: center;
+    padding: 15px 20px 10px;
+}
+
+.logo-titulo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    
+    /* Nuevo código para alinear las franjas blancas */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espacio entre las franjas y el texto */
+}
+
+/* Crea las franjas blancas a izquierda y derecha */
+.logo-titulo h1::before,
+.logo-titulo h1::after {
+    content: "";
+    height: 3px;          /* Grosor de la franja */
+    width: 80px;          /* Largo de la franja */
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+.logo-titulo p {
+    font-size: 0.9rem;
+    color: #a3b18a; /* Verde salvia claro */
+}
+
+.menu-horizontal {
+    background-color: #1e4d36; /* Verde musgo */
+}
+
+.menu-horizontal ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu-horizontal li a {
+    display: block;
+    color: #f8f9fa;
+    text-decoration: none;
+    padding: 12px 22px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.menu-horizontal li a:hover,
+.menu-horizontal li a.activo {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-bottom: 3px solid #e09f3e; /* Acento dorado/tierra de brújula */
+    color: #e09f3e;
+}
+
+/* Sección Hero con Imagen de Fondo */
+.hero-fondo {
+    height: 460px;
+    background-color: #1e4d36; /* Respaldo verde si no hay imagen */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-contenido {
+    max-width: 750px;
+}
+
+.hero-contenido h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 10px rgba(0, 0, 0, 0.7);
+}
+
+.hero-contenido p {
+    font-size: 1.15rem;
+    margin-bottom: 28px;
+    text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Botón estilo expedición */
+.boton-explorar {
+    display: inline-block;
+    background-color: #386641; /* Verde montaña vibrante */
+    color: white;
+    padding: 14px 32px;
+    border-radius: 6px; /* Bordes más firmes y aventureros */
+    border: 2px solid #a3b18a;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.boton-explorar:hover {
+    background-color: #e09f3e; /* Cambia a tono tierra/ámbar al pasar el mouse */
+    color: #143625;
+    border-color: #e09f3e;
+    transform: translateY(-3px);
+}
+
+/* Contenido Principal y Tarjetas */
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.lugares h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 35px;
+    color: #143625;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(20, 54, 37, 0.1);
+    border-bottom: 4px solid #386641; /* Detalle verde en la base */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(20, 54, 37, 0.2);
+}
+
+.tarjeta-imagen {
+    height: 200px;
+    background-color: #dad7cd; /* Tono piedra suave si aún no hay foto */
+    background-size: cover;
+    background-position: center;
+}
+
+.tarjeta-texto {
+    padding: 25px;
+}
+
+.tarjeta-texto h4 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: #1e4d36;
+}
+
+.tarjeta-texto p {
+    font-size: 0.95rem;
+    color: #3a4f3a;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #143625;
+    color: #a3b18a;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
+/* Botón flotante de WhatsApp */
+.boton-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25D366; /* Verde oficial de WhatsApp */
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    z-index: 1200; /* Siempre visible sobre las tarjetas */
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boton-whatsapp:hover {
+    background-color: #1ebe57;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(37, 211, 102, 0.45);
+}
+
+.icono-whatsapp {
+    width: 24px;
+    height: 24px;
+    fill: #ffffff;
+}

@@ -1,0 +1,382 @@
+/* Variables de diseño */
+:root {
+    --color-primario: #1d4ed8;      /* Azul andino */
+    --color-secundario: #0f172a;    /* Azul oscuro elegante */
+    --color-acento: #f59e0b;        /* Ámbar cálido */
+    --color-fondo: #f8fafc;         /* Blanco humo suave */
+    --color-blanco: #ffffff;
+    --color-texto: #334155;
+    --sombra: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.1rem 8%;
+    background-color: rgba(224, 242, 254, 0.96); /* Celeste claro suave */
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 4px solid transparent;
+    border-image: repeating-linear-gradient(
+        90deg,
+        var(--color-indigo) 0 20px,
+        var(--color-terracota) 20px 40px,
+        var(--color-dorado) 40px 60px,
+        var(--color-turquesa) 60px 80px
+    ) 1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-secundario);
+}
+
+.logo span {
+    color: var(--color-primario);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-secundario);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--color-primario);
+}
+
+.btn-nav {
+    background-color: var(--color-primario);
+    color: var(--color-blanco) !important;
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+}
+
+/* Sección Hero en dos columnas */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(15, 23, 42, 0.70), rgba(15, 23, 42, 0.80)), 
+                url('img/ibarra.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: var(--color-blanco);
+    padding: 7rem 8% 4rem;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
+    align-items: center;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    margin: 1rem 0;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #e2e8f0;
+    text-align: justify;
+}
+
+/* Contenedor responsivo para el video */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--color-secundario);
+    font-weight: 600;
+    padding: 0.9rem 2.2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+}
+
+/* Contenedor general y tarjetas */
+.container {
+    padding: 6rem 8%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: var(--color-secundario);
+    margin-bottom: 0.5rem;
+}
+
+/* Diseño de Pirámide Invertida (3 arriba, 2 centradas abajo) */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2.5rem;
+}
+
+/* Estilos de cada tarjeta (ESTO FALTABA PARA QUE SALGAN LAS IMÁGENES) */
+.card {
+    grid-column: span 2;
+    background: var(--color-blanco);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img {
+    width: 100%;
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card-body {
+    padding: 1.8rem;
+}
+
+.card-body h3 {
+    color: var(--color-secundario);
+    margin-bottom: 0.8rem;
+}
+
+.card-body p {
+    text-align: justify;
+}
+
+/* La tarjeta 4 empieza en la columna 2 para quedar centrada */
+.grid-cards .card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+/* La tarjeta 5 empieza en la columna 4 para quedar centrada junto a la 4 */
+.grid-cards .card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+/* Gastronomía */
+/* Gastronomía (Tarjetas Horizontales Estilo Menú) */
+.gastronomia {
+    background-color: var(--color-blanco);
+}
+
+.tag {
+    display: inline-block;
+    color: var(--color-primario);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.gastro-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas anchas */
+    gap: 2rem;
+}
+
+.gastro-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: var(--color-fondo);
+    padding: 1.5rem;
+    border-radius: 16px;
+    border-left: 5px solid var(--color-acento); /* Detalle lateral diferente */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.gastro-card:hover {
+    transform: translateX(8px); /* Se desliza suavemente a la derecha en vez de subir */
+    background-color: var(--color-blanco);
+    box-shadow: var(--sombra);
+}
+
+.gastro-thumb {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%; /* Imagen circular tipo plato */
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 3px solid var(--color-blanco);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.gastro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.gastro-header h3 {
+    color: var(--color-secundario);
+    font-size: 1.2rem;
+}
+
+.gastro-badge {
+    background-color: rgba(29, 78, 216, 0.1);
+    color: var(--color-primario);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+    white-space: nowrap;
+}
+
+.gastro-info p {
+    font-size: 0.95rem;
+    color: var(--color-texto);
+    text-align: justify;
+}
+/* Adorno floral decorativo */
+.divider-floral {
+    display: block;
+    width: 100%;
+    max-width: 380px; /* Controla qué tan ancho se ve */
+    height: auto;
+    margin: 0 auto 1rem auto; /* Lo centra y le da espacio abajo */
+    mix-blend-mode: multiply; /* Hace transparente el fondo blanco de la imagen */
+    opacity: 0.8; /* Suaviza el negro para que combine con el diseño */
+}
+
+
+/* CTA y Footer */
+.cta {
+    background: linear-gradient(135deg, var(--color-secundario), var(--color-primario));
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 5rem 20px;
+}
+
+.cta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.cta p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+footer {
+    background-color: var(--color-secundario);
+    color: #94a3b8;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Adaptación para tablets y celulares */
+@media (max-width: 992px) {
+    .grid-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .card,
+    .grid-cards .card:nth-child(4),
+    .grid-cards .card:nth-child(5) {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    .hero-container,
+    .gastro-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,432 @@
+:root {
+    --arena-fondo: #faf6ee;         /* Papel arena cálido */
+    --terracota-sol: #d94e1f;       /* Naranja solar vibrante */
+    --amarillo-sol: #eab308;        /* Amarillo girasol */
+    --verde-montana: #1b4332;       /* Verde bosque profundo */
+    --blanco: #ffffff;
+    --texto: #2d2a26;
+    --borde-suave: #e6dec8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--arena-fondo);
+    color: var(--texto);
+    line-height: 1.65;
+    /* Patrón sutil de puntos topográficos en el fondo */
+    background-image: radial-gradient(#d6cbb5 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+h1, h2, h3 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: var(--verde-montana);
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 8%;
+    background-color: rgba(250, 246, 238, 0.94);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--borde-suave);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--verde-montana);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.45rem 1.1rem;
+    border-radius: 50px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: var(--terracota-sol);
+    color: var(--blanco);
+}
+
+/* Hero Estilo Postal de Expedición */
+.hero {
+    min-height: 100vh;
+    padding: 8rem 8% 5rem;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at 85% 20%, rgba(234, 179, 8, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 15% 80%, rgba(217, 78, 31, 0.12) 0%, transparent 50%);
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Marco tipo Postal Inclinada para el Video */
+.postcard-frame {
+    background-color: var(--blanco);
+    padding: 14px 14px 18px;
+    border-radius: 18px;
+    border: 2px solid var(--borde-suave);
+    box-shadow: 0 25px 50px rgba(27, 67, 50, 0.14);
+    transform: rotate(-1.5deg);
+    transition: transform 0.4s ease;
+}
+
+.postcard-frame:hover {
+    transform: rotate(0deg);
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #000;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.postcard-caption {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--terracota-sol);
+    margin-top: 0.9rem;
+    padding: 0 0.4rem;
+    letter-spacing: 0.8px;
+}
+
+.solar-stamp {
+    display: inline-block;
+    background-color: #fef08a;
+    color: var(--verde-montana);
+    border: 2px dashed var(--terracota-sol);
+    padding: 0.45rem 1.1rem;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: 3.4rem;
+    line-height: 1.1;
+    margin-bottom: 1.3rem;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    text-align: justify;
+    color: #44403c;
+}
+
+/* Contenedor General */
+.container {
+    padding: 5.5rem 8%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.compass-tag {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--terracota-sol);
+    letter-spacing: 1.5px;
+    margin-bottom: 0.4rem;
+}
+
+.section-header h2 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Atractivos: Cuadrícula con Formas Orgánicas */
+.organic-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2.2rem;
+}
+
+.organic-card {
+    grid-column: span 2;
+    background-color: var(--blanco);
+    padding: 1.3rem;
+    border-radius: 26px;
+    border: 1px solid var(--borde-suave);
+    box-shadow: 0 12px 28px rgba(27, 67, 50, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.organic-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Las 2 tarjetas inferiores ocupan 50% cada una */
+.organic-wide {
+    grid-column: span 3;
+}
+
+.organic-img-box {
+    width: 100%;
+    height: 225px;
+    overflow: hidden;
+    margin-bottom: 1.2rem;
+}
+
+/* Recortes orgánicos tipo piedra de río / montaña */
+.shape-1 {
+    border-radius: 45px 14px 45px 14px;
+}
+.shape-2 {
+    border-radius: 14px 45px 14px 45px;
+}
+.shape-3 {
+    border-radius: 30px 30px 10px 10px;
+}
+
+.organic-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.organic-card:hover .organic-img-box img {
+    transform: scale(1.06);
+}
+
+.alt-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--terracota-sol);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 0.3rem;
+}
+
+.organic-body h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.organic-body p {
+    font-size: 0.94rem;
+    text-align: justify;
+    color: #57534e;
+}
+
+/* Gastronomía: Tarjetas con Avatar Circular Sobresaliente */
+.gastronomia {
+    background-color: #f3ece0;
+    border-top: 2px dashed var(--borde-suave);
+    border-bottom: 2px dashed var(--borde-suave);
+    padding-top: 2rem;
+}
+
+.dish-circle-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4.5rem; /* Espacio para que sobresalgan los círculos */
+}
+
+.dish-card {
+    background-color: var(--blanco);
+    border-radius: 24px;
+    padding: 0 1.4rem 1.8rem;
+    text-align: center;
+    border: 1px solid var(--borde-suave);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--terracota-sol);
+}
+
+.dish-avatar {
+    width: 130px;
+    height: 130px;
+    margin: -65px auto 1rem; /* Hace que la foto sobresalga por arriba */
+    border-radius: 50%;
+    padding: 5px;
+    background: linear-gradient(135deg, var(--terracota-sol), var(--amarillo-sol));
+    box-shadow: 0 10px 20px rgba(217, 78, 31, 0.2);
+}
+
+.dish-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 3px solid var(--blanco);
+}
+
+.dish-pill {
+    display: inline-block;
+    background-color: #fef3c7;
+    color: var(--terracota-sol);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.25rem 0.8rem;
+    border-radius: 50px;
+    margin-bottom: 0.5rem;
+}
+
+.dish-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.dish-card p {
+    font-size: 0.9rem;
+    text-align: justify;
+    color: #57534e;
+}
+
+/* Llamado a la acción estilo Ticket de Viaje */
+.cta {
+    padding: 5.5rem 8%;
+}
+
+.cta-ticket {
+    max-width: 950px;
+    margin: 0 auto;
+    background-color: var(--verde-montana);
+    color: var(--blanco);
+    padding: 4rem 2.5rem;
+    border-radius: 28px;
+    text-align: center;
+    border: 3px dashed var(--amarillo-sol);
+    box-shadow: 0 20px 45px rgba(27, 67, 50, 0.22);
+}
+
+.ticket-label {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--amarillo-sol);
+    margin-bottom: 0.7rem;
+}
+
+.cta-ticket h2 {
+    color: var(--blanco);
+    font-size: 2.6rem;
+    margin-bottom: 0.8rem;
+}
+
+.cta-ticket p {
+    color: #d8f3dc;
+    font-size: 1.05rem;
+    margin-bottom: 2.2rem;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background-color: var(--terracota-sol);
+    color: var(--blanco);
+    font-weight: 700;
+    padding: 1rem 2.3rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #c2410c;
+    transform: translateY(-3px);
+}
+
+footer {
+    background-color: #132a1e;
+    color: #b7e4c7;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Adaptación Responsiva */
+@media (max-width: 1024px) {
+    .organic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .organic-card,
+    .organic-wide {
+        grid-column: span 1;
+    }
+    .dish-circle-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 0.8rem;
+        font-size: 0.82rem;
+    }
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .hero-container,
+    .organic-grid,
+    .dish-circle-grid {
+        grid-template-columns: 1fr;
+    }
+    .postcard-frame {
+        transform: none;
+    }
+}

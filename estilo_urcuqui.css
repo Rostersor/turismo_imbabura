@@ -1,0 +1,400 @@
+:root {
+    --petroleo: #0f4c5c;            /* Azul mineral profundo */
+    --turquesa-termal: #06b6d4;     /* Turquesa aguas termales */
+    --menta-vapor: #f0fdfa;         /* Fondo vapor suave */
+    --basalto: #18181b;             /* Roca volcánica oscura */
+    --blanco: #ffffff;
+    --texto: #334155;
+    --borde-cristal: #ccfbf1;
+    --sombra: 0 15px 35px rgba(15, 76, 92, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lora', serif;
+    background-color: var(--menta-vapor);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3, .navbar, .thermal-badge, .tag, .t-pill, .mineral-tag, .btn-primary {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Navegación Glassmorphism */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.1rem 8%;
+    background-color: rgba(240, 253, 250, 0.85);
+    backdrop-filter: blur(14px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(6, 182, 212, 0.3);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2.3rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--petroleo);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: var(--turquesa-termal);
+    color: var(--blanco);
+}
+
+/* Hero Termal Volcánico */
+.hero {
+    min-height: 100vh;
+    background: radial-gradient(circle at top right, #0e7490 0%, var(--petroleo) 45%, var(--basalto) 100%);
+    display: flex;
+    align-items: center;
+    color: var(--blanco);
+    padding: 7.5rem 8% 4.5rem;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 3.5rem;
+    align-items: center;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.thermal-badge {
+    display: inline-block;
+    background-color: rgba(6, 182, 212, 0.18);
+    border: 1px solid var(--turquesa-termal);
+    color: #a5f3fc;
+    padding: 0.45rem 1.2rem;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 3.3rem;
+    margin: 1.1rem 0;
+    line-height: 1.15;
+    color: var(--blanco);
+}
+
+.hero p {
+    font-size: 1.05rem;
+    color: #e0f2fe;
+    text-align: justify;
+}
+
+/* Marco estilo Cristal para el Video */
+.glass-frame {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 12px;
+    border-radius: 22px;
+    border: 1px solid rgba(165, 243, 252, 0.4);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background-color: #000;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Contenedor General */
+.container {
+    padding: 6rem 8%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--turquesa-termal);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.4rem;
+}
+
+.section-header h2 {
+    font-size: 2.8rem;
+    color: var(--petroleo);
+    margin-bottom: 0.5rem;
+}
+
+/* Atractivos: 2 Grandes Arriba, 3 Medianas Abajo (Grid de 6 columnas) */
+.thermal-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2rem;
+}
+
+.t-card {
+    background-color: var(--blanco);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--borde-cristal);
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.t-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(6, 182, 212, 0.18);
+}
+
+/* Las 2 tarjetas superiores ocupan 3 columnas cada una (50% y 50%) */
+.t-large {
+    grid-column: span 3;
+}
+
+/* Las 3 tarjetas inferiores ocupan 2 columnas cada una (33.3% cada una) */
+.t-small {
+    grid-column: span 2;
+}
+
+.t-img-wrap {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+}
+
+.t-large .t-img-wrap {
+    height: 270px;
+}
+
+.t-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.t-card:hover .t-img-wrap img {
+    transform: scale(1.05);
+}
+
+.t-pill {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background-color: rgba(15, 76, 92, 0.9);
+    color: #a5f3fc;
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 0.3rem 0.85rem;
+    border-radius: 50px;
+}
+
+.t-body {
+    padding: 1.7rem;
+}
+
+.t-body h3 {
+    font-size: 1.4rem;
+    color: var(--petroleo);
+    margin-bottom: 0.6rem;
+}
+
+.t-body p {
+    font-size: 0.94rem;
+    text-align: justify;
+}
+
+/* Gastronomía: Tarjetas con Borde Lateral Turquesa */
+.gastronomia {
+    background-color: var(--blanco);
+    border-top: 1px solid var(--borde-cristal);
+    border-bottom: 1px solid var(--borde-cristal);
+}
+
+.gastro-mineral-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.mineral-card {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    background-color: var(--menta-vapor);
+    padding: 1.3rem;
+    border-radius: 18px;
+    border-right: 5px solid var(--turquesa-termal);
+    box-shadow: 0 8px 20px rgba(15, 76, 92, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.mineral-card:hover {
+    transform: translateX(-6px);
+}
+
+.mineral-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 16px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.mineral-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--petroleo);
+    background-color: #ccfbf1;
+    padding: 0.2rem 0.7rem;
+    border-radius: 50px;
+    margin-bottom: 0.4rem;
+}
+
+.mineral-body h3 {
+    font-size: 1.28rem;
+    color: var(--petroleo);
+    margin-bottom: 0.4rem;
+}
+
+.mineral-body p {
+    font-size: 0.91rem;
+    text-align: justify;
+}
+
+/* Llamado a la acción final */
+.cta {
+    padding: 5.5rem 8%;
+    background-color: var(--menta-vapor);
+}
+
+.cta-wave-box {
+    max-width: 950px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, var(--petroleo), #164e63);
+    color: var(--blanco);
+    padding: 4.2rem 2.5rem;
+    border-radius: 32px;
+    text-align: center;
+    box-shadow: 0 22px 45px rgba(15, 76, 92, 0.25);
+    border-top: 5px solid var(--turquesa-termal);
+}
+
+.cta-wave-box h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+    color: var(--blanco);
+}
+
+.cta-wave-box p {
+    margin-bottom: 2.2rem;
+    font-size: 1.06rem;
+    color: #cffafe;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background-color: var(--turquesa-termal);
+    color: var(--basalto);
+    font-weight: 700;
+    padding: 0.95rem 2.2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #22d3ee;
+    transform: translateY(-3px);
+}
+
+footer {
+    background-color: var(--basalto);
+    color: #a5f3fc;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Adaptación Responsiva */
+@media (max-width: 992px) {
+    .thermal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .t-large,
+    .t-small {
+        grid-column: span 1;
+    }
+    .gastro-mineral-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 0.8rem;
+        font-size: 0.85rem;
+    }
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .hero-container,
+    .thermal-grid {
+        grid-template-columns: 1fr;
+    }
+    .mineral-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .mineral-img {
+        width: 100%;
+        height: 190px;
+    }
+}

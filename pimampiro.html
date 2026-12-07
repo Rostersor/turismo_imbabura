@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pimampiro | ImbaTour</title>
+    <link rel="icon" type="image/x-icon" href="img/Icono_Pag.ico">
+    <link rel="stylesheet" href="estilo_pimampiro.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navegación Estilo Expedición -->
+    <header class="navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Página principal</a></li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#atractivos">Qué Visitar</a></li>
+                <li><a href="#gastronomia">Sabores</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Principal (Hero Estilo Postal de Expedición) -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <!-- Columna Izquierda: Video estilo Postal Inclinada -->
+            <div class="hero-video">
+                <div class="postcard-frame">
+                    <div class="video-wrapper">
+                        <!-- Reemplaza VIDEO_ID_PIMAMPIRO con el enlace embed de tu video -->
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/obZOJUeYFRc?si=zroRXPf-4e_L9VC5"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="postcard-caption">
+                        <span>✦ POSTAL DESDE EL ORIENTE DE IMBABURA</span>
+                        <span>2.165 m s. n. m.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Texto con Sello Solar -->
+            <div class="hero-content">
+                <div class="solar-stamp">☀ TIERRA DEL SOL & DEL TRUEQUE</div>
+                <h1>Donde el sol despierta los Andes y la tradición sigue viva</h1>
+                <p>Ubicado al oriente de Imbabura, Pimampiro sorprende con sus contrastes climáticos que van desde
+                    valles frutales bañados por el sol hasta los páramos sagrados de la Laguna de Puruhanta. Reconocido
+                    por mantener vigente el ancestral Trueque —Patrimonio Cultural Inmaterial del Ecuador—, este cantón
+                    te invita a explorar terrazas preincaicas, petroglifos milenarios y rutas de eco-aventura con vistas
+                    inolvidables.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atractivos Principales (Tarjetas con Recorte Orgánico) -->
+    <section id="atractivos" class="container">
+        <div class="section-header">
+            <span class="compass-tag">🧭 RUTA DE EXPLORACIÓN</span>
+            <h2>Lugares Imperdibles</h2>
+            <p>Desde lagunas escondidas en el Parque Nacional Cayambe-Coca hasta vestigios arqueológicos llenos de
+                historia.</p>
+        </div>
+
+        <div class="organic-grid">
+            <!-- LUGAR 1 -->
+            <article class="organic-card">
+                <div class="organic-img-box shape-1">
+                    <img src="img/puruhanta.jpg" alt="Laguna de Puruhanta">
+                </div>
+                <div class="organic-body">
+                    <span class="alt-tag">3.500 m • Páramo Sagrado</span>
+                    <h3>Laguna de Puruhanta</h3>
+                    <p>Enclavada dentro del Parque Nacional Cayambe-Coca, esta imponente laguna rodeada de bosques
+                        nublados y pajonales es refugio del oso de anteojos y el cóndor andino.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 2 -->
+            <article class="organic-card">
+                <div class="organic-img-box shape-2">
+                    <img src="img/pertroglifos.jpg" alt="Petroglifos de Shanshipamba">
+                </div>
+                <div class="organic-body">
+                    <span class="alt-tag">Arqueología Ancestral</span>
+                    <h3>Petroglifos de Shanshipamba</h3>
+                    <p>Enormes rocas volcánicas grabadas hace siglos por culturas precolombinas con espirales, rostros y
+                        símbolos solares en medio de un entorno natural apacible.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 3 -->
+            <article class="organic-card">
+                <div class="organic-img-box shape-3">
+                    <img src="img/mirador_del_oso.jpg" alt="Mirador del Oso y Ruta del Vértigo">
+                </div>
+                <div class="organic-body">
+                    <span class="alt-tag">Eco-Aventura</span>
+                    <h3>Mirador del Oso y Ruta del Vértigo</h3>
+                    <p>Siente la adrenalina en sus columpios extremos sobre el abismo, senderos interpretativos y
+                        miradores naturales con vistas panorámicas hacia todo el valle.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 4 -->
+            <article class="organic-card organic-wide">
+                <div class="organic-img-box shape-1">
+                    <img src="img/terrazas.jpg" alt="Terrazas Agrícolas de El Inga">
+                </div>
+                <div class="organic-body">
+                    <span class="alt-tag">Ingeniería Preincaica</span>
+                    <h3>Terrazas Agrícolas de El Inga</h3>
+                    <p>Antiguos sistemas de cultivo escalonados tallados en las laderas de las montañas, testimonio vivo
+                        de la sabiduría agrícola ancestral de los primeros pobladores de la región.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 5 -->
+            <article class="organic-card organic-wide">
+                <div class="organic-img-box shape-2">
+                    <img src="img/trueque.jpg" alt="Plaza del Trueque en Pimampiro">
+                </div>
+                <div class="organic-body">
+                    <span class="alt-tag">Patrimonio Inmaterial</span>
+                    <h3>El Trueque del Sol</h3>
+                    <p>Cada Semana Santa, miles de familias indígenas, afrodescendientes y mestizas intercambian frutas
+                        de valle por granos de sierra sin utilizar monedas, celebrando la solidaridad.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!-- Sección Gastronomía (Tarjetas con Foto Circular Sobresaliente) -->
+    <section id="gastronomia" class="gastronomia">
+        <div class="container">
+            <div class="section-header">
+                <span class="compass-tag">🍊 DESPENSA DE IMBABURA</span>
+                <h2>Sabores de la Tierra del Sol</h2>
+                <p>Pimampiro combina la frescura de sus huertas frutales con la sazón tradicional de montaña y páramo.
+                </p>
+            </div>
+
+            <div class="dish-circle-grid">
+                <!-- PLATO 1 -->
+                <article class="dish-card">
+                    <div class="dish-avatar">
+                        <img src="img/trucha.jpg" alt="Trucha Fresca de Puruhanta">
+                    </div>
+                    <span class="dish-pill">De Montaña</span>
+                    <h3>Trucha de Puruhanta</h3>
+                    <p>Criada en aguas puras de vertiente y preparada frita o al ajillo, servida con patacones
+                        crocantes, papas doradas y ensalada fresca.</p>
+                </article>
+
+                <!-- PLATO 2 -->
+                <article class="dish-card">
+                    <div class="dish-avatar">
+                        <img src="img/frutas.jpg" alt="Frutas Frescas y Conservas">
+                    </div>
+                    <span class="dish-pill">Huerta Solar</span>
+                    <h3>Frutas y Conservas</h3>
+                    <p>Mandarinas dulces, aguacates cremosos, duraznos y mermeladas artesanales cosechadas directamente
+                        en los valles soleados del cantón.</p>
+                </article>
+
+                <!-- PLATO 3 -->
+                <article class="dish-card">
+                    <div class="dish-avatar">
+                        <img src="img/cuy_mani.jpg" alt="Cuy Asado con Maní">
+                    </div>
+                    <span class="dish-pill">Plato Festivo</span>
+                    <h3>Cuy Asado con Maní</h3>
+                    <p>Asado lentamente al carbón y acompañado de papas cholas bañadas en salsa de maní tostado, mote
+                        cocido y ají de pepa de sambo.</p>
+                </article>
+
+                <!-- PLATO 4 -->
+                <article class="dish-card">
+                    <div class="dish-avatar">
+                        <img src="img/mazamorra.jpg" alt="Mazamorra de Maíz y Chicha">
+                    </div>
+                    <span class="dish-pill">Receta Ancestral</span>
+                    <h3>Mazamorra y Chicha</h3>
+                    <p>Bebidas y postres tradicionales preparados con maíz tierno molido, panela orgánica y especias
+                        dulces de las cocinas comunitarias.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Llamado a la acción final -->
+    <section id="planifica" class="cta">
+        <div class="cta-ticket">
+            <span class="ticket-label">PRÓXIMO DESTINO • ORIENTE DE IMBABURA</span>
+            <h2>¿Listo para explorar Pimampiro?</h2>
+            <p>A solo 45 minutos de Ibarra, la Tierra del Sol te espera con naturaleza viva y tradición.</p>
+            <a href="https://maps.app.goo.gl/pPEZw6UP5pUa9sUx6" target="_blank" rel="noopener noreferrer"
+                class="btn-primary">
+                <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Ver Pimampiro en Google Maps</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ImbaTour - Guía Turística de Pimampiro, Imbabura. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>

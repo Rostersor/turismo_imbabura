@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antonio Ante | ImbaTour</title>
+    <link rel="icon" type="image/x-icon" href="img/Icono_Pag.ico">
+    <link rel="stylesheet" href="estilo_antonio_ante.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navegación Editorial Minimalista -->
+    <header class="navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">← Página principal</a></li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#atractivos">Qué Visitar</a></li>
+                <li><a href="#gastronomia">Sabores</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Principal (Hero Estilo Portada de Moda / Fondo Claro) -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-top-meta">
+                <span>CANTÓN ANTONIO ANTE • IMBABURA</span>
+                <span>EDICIÓN TEXTIL & CULTURA</span>
+            </div>
+
+            <div class="hero-main-grid">
+                <!-- Columna Izquierda: Título Gigante y Texto -->
+                <div class="hero-content">
+                    <h1>Hilos de historia, diseño y sabor andino</h1>
+                    <p>Con su vibrante cabecera cantonal en Atuntaqui, Antonio Ante es el corazón textil del norte del
+                        Ecuador. Este destino fusiona el legado histórico de la Fábrica Imbabura con modernas galerías
+                        de confección, parroquias llenas de identidad como Andrade Marín, Natabuela, Chaltura y San
+                        Roque, y una gastronomía criolla reconocida en todo el país. Un lugar donde el arte del tejido y
+                        la calidez de su gente marcan tendencia.</p>
+                </div>
+
+                <!-- Columna Derecha: Video con Etiqueta Flotante -->
+                <div class="hero-video">
+                    <div class="video-tag">▶ VIDEO DESTACADO</div>
+                    <div class="video-wrapper">
+                        <!-- Reemplaza VIDEO_ID_ANTONIO_ANTE con el enlace embed de tu video -->
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/Roh73Jump1s?si=hsojCn8DhSt2vXXN"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atractivos Principales (Galería Escalonada Tipo Pasarela) -->
+    <section id="atractivos" class="container">
+        <div class="section-header">
+            <span class="pill-tag">01 / DESTINOS</span>
+            <h2>Lugares Imperdibles</h2>
+            <p>Desde patrimonio industrial histórico hasta rutas de moda textil y paisajes a los pies del Imbabura.</p>
+        </div>
+
+        <div class="runway-grid">
+            <!-- LUGAR 1 -->
+            <article class="runway-card">
+                <div class="runway-img-box">
+                    <img src="img/2023_08 Fábrica Imbabura.jpg" alt="Complejo Cultural Fábrica Imbabura">
+                    <span class="runway-badge">Patrimonio</span>
+                </div>
+                <div class="runway-body">
+                    <h3>Fábrica Imbabura</h3>
+                    <p>Antigua giganta textil de principios del siglo XX en Andrade Marín, transformada hoy en un
+                        moderno complejo cultural y museo interactivo con maquinaria original y salas de arte.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 2 (Desplazada hacia abajo en escritorio) -->
+            <article class="runway-card runway-offset">
+                <div class="runway-img-box">
+                    <img src="img/ruta.jpg" alt="Zona Comercial Textil de Atuntaqui">
+                    <span class="runway-badge">Moda & Diseño</span>
+                </div>
+                <div class="runway-body">
+                    <h3>Ruta Textil de Atuntaqui</h3>
+                    <p>Recorre las principales avenidas comerciales de Atuntaqui, repletas de almacenes y talleres que
+                        exhiben prendas de vestir en tejido de punto y algodón con calidad de exportación.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 3 -->
+            <article class="runway-card">
+                <div class="runway-img-box">
+                    <img src="img/natabuela.jpg" alt="Cultura Natabuela">
+                    <span class="runway-badge">Cultura Viva</span>
+                </div>
+                <div class="runway-body">
+                    <h3>Parroquia de Natabuela</h3>
+                    <p>Hogar del pueblo ancestral Natabuela, reconocido por su vestimenta tradicional de grandes
+                        sombreros blancos, anacos bordados a mano, música autóctona y celebraciones tradicionales.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 4 (Desplazada hacia abajo) -->
+            <article class="runway-card runway-offset">
+                <div class="runway-img-box">
+                    <img src="img/natabuela.jpg" alt="Parroquia San José de Chaltura">
+                    <span class="runway-badge">Tradición Rural</span>
+                </div>
+                <div class="runway-body">
+                    <h3>San José de Chaltura</h3>
+                    <p>Famosa como la tierra del mejor cuy asado y la hospitalidad campestre, ofrece quintas
+                        tradicionales, paisajes agrícolas y un entorno apacible ideal para compartir en familia.</p>
+                </div>
+            </article>
+
+            <!-- LUGAR 5 -->
+            <article class="runway-card">
+                <div class="runway-img-box">
+                    <img src="img/imbabura.jpg" alt="San Roque y Volcán Imbabura">
+                    <span class="runway-badge">Naturaleza</span>
+                </div>
+                <div class="runway-body">
+                    <h3>San Roque y el Imbabura</h3>
+                    <p>Puerta de entrada hacia los senderos de ascenso al volcán Imbabura, rodeada de bosques andinos,
+                        vertientes cristalinas y miradores que dominan todo el valle central.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!-- Sección Gastronomía (Tarjetas Retrato Numeradas) -->
+    <section id="gastronomia" class="gastronomia">
+        <div class="container">
+            <div class="section-header">
+                <span class="pill-tag">02 / GASTRONOMÍA</span>
+                <h2>Sabores que hacen historia</h2>
+                <p>Parada obligatoria en Imbabura para disfrutar de recetas criollas preparadas en paila de bronce y
+                    horno de leña.</p>
+            </div>
+
+            <div class="portrait-grid">
+                <!-- PLATO 1 -->
+                <article class="portrait-card">
+                    <span class="bg-num">01</span>
+                    <img src="img/fritada.jpg" alt="Fritada de Atuntaqui" class="portrait-img">
+                    <h3>Fritada Antense</h3>
+                    <p>Trozos dorados de cerdo cocinados en paila de bronce, servidos con mote, choclo, papas cocidas,
+                        tostado, maduro frito y ají criollo.</p>
+                </article>
+
+                <!-- PLATO 2 -->
+                <article class="portrait-card">
+                    <span class="bg-num">02</span>
+                    <img src="img/cuy.jpg" alt="Cuy Asado de Chaltura" class="portrait-img">
+                    <h3>Cuy Asado de Chaltura</h3>
+                    <p>Adobado con especias tradicionales y asado lentamente al carbón hasta lograr una piel crocante,
+                        acompañado de papas con salsa de maní.</p>
+                </article>
+
+                <!-- PLATO 3 -->
+                <article class="portrait-card">
+                    <span class="bg-num">03</span>
+                    <img src="img/pan_leña.jpg" alt="Helados de Crema y Pan de Leña" class="portrait-img">
+                    <h3>Helados y Pan de Leña</h3>
+                    <p>Refrescantes helados artesanales de crema de sabores clásicos acompañados de pan recién salido de
+                        hornos tradicionales de ladrillo.</p>
+                </article>
+
+                <!-- PLATO 4 -->
+                <article class="portrait-card">
+                    <span class="bg-num">04</span>
+                    <img src="img/hornado.jpg" alt="Hornado en Horno de Leña" class="portrait-img">
+                    <h3>Hornado Criollo</h3>
+                    <p>Cerdo horneado durante horas con chicha y aliños naturales, servido con llapingachos dorados,
+                        agrio tradicional y mote tierno.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Llamado a la acción final -->
+    <section id="planifica" class="cta">
+        <div class="cta-inner">
+            <span class="pill-tag light">03 / UBICACIÓN</span>
+            <h2>¿Listo para visitar Antonio Ante?</h2>
+            <p>Ubicado estratégicamente entre Ibarra y Otavalo, Atuntaqui te espera con diseño, cultura y tradición.</p>
+            <a href="https://maps.app.goo.gl/yt37RGFvE3tAKxzh6" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Ubicar Atuntaqui en Google Maps</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ImbaTour - Guía Turística de Antonio Ante, Imbabura. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
